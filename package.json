@@ -1,0 +1,15 @@
+{
+  "name": "farsel-mobile",
+  "version": "1.0.0",
+  "description": "Farsel Mobile - Phone sales and repairs",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'No build step required for static site'"
+  },
+  "keywords": ["phone", "mobile", "repair"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  }
+}
